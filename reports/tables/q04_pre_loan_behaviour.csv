@@ -1,0 +1,15 @@
+feature,kind,repaid_or_current,defaulted
+Loans (count),count,606.0,76.0
+Median average balance (CZK),median,42201.688,25912.931
+Median minimum balance (CZK),median,23059.2,7312.4
+Median average balance / instalment (x),median,11.332,5.077
+Median minimum balance / instalment (x),median,6.094,1.208
+Median instalment / monthly inflow,median,0.143,0.194
+Median monthly inflow (CZK),median,23693.167,17705.667
+Median loan amount (CZK),median,110436.0,188460.0
+Share with a negative-balance day,share,0.0,0.197
+Share charged penalty interest,share,0.003,0.211
+Share holding a card,share,0.059,0.0
+Share on a joint account,share,0.239,0.0
+Cash withdrawals / client debits,mean,0.803,0.939
+Median owner age (years),median,37.0,37.5

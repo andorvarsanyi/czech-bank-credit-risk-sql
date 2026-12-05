@@ -1,0 +1,13 @@
+metric,value
+clients,5369.0
+accounts,4500.0
+transactions,1056320.0
+loans,682.0
+contractual_repayments_czk_m,103.3
+default_rate_pct,11.1
+default_rate_by_volume_pct,15.1
+accounts_with_loan_pct,15.2
+accounts_with_card_pct,19.8
+accounts_with_standing_order_pct,83.5
+loans_to_owners_under_18,30.0
+loans_branch_outside_home_district,60.0

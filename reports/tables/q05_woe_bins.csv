@@ -1,0 +1,105 @@
+feature_group,feature,bin,bin_label,n,bad,default_rate_pct,woe,iv_contribution,small_bin
+borrower,account_age_days,0,102.00 to 238.00,134,22,16.4,-0.438,0.0446,False
+borrower,account_age_days,1,239.00 to 343.00,137,12,8.8,0.259,0.0122,False
+borrower,account_age_days,2,344.00 to 447.00,138,17,12.3,-0.11,0.0026,False
+borrower,account_age_days,3,448.00 to 560.00,133,15,11.3,-0.014,0.0,False
+borrower,account_age_days,4,561.00 to 697.00,140,10,7.1,0.472,0.0381,False
+behaviour,any_negative_day,1,false,667,61,9.2,0.224,0.0449,False
+behaviour,any_negative_day,2,true,15,15,100.0,-5.499,1.1024,True
+behaviour,any_penalty_interest,1,false,664,60,9.0,0.237,0.0498,False
+behaviour,any_penalty_interest,2,true,18,16,88.9,-3.952,0.8305,True
+behaviour,avg_balance_90d,0,"-4,020.52 to 25,939.27",136,39,28.7,-1.144,0.3925,False
+behaviour,avg_balance_90d,1,"26,049.37 to 35,088.74",136,15,11.0,0.011,0.0,False
+behaviour,avg_balance_90d,2,"35,110.00 to 45,209.79",137,11,8.0,0.35,0.0215,False
+behaviour,avg_balance_90d,3,"45,250.34 to 57,846.03",136,5,3.7,1.126,0.1645,False
+behaviour,avg_balance_90d,4,"57,910.06 to 86,365.66",137,6,4.4,0.959,0.1279,False
+behaviour,balance_change_90d,0,"-54,904.89 to -10,431.65",136,18,13.2,-0.191,0.0078,False
+behaviour,balance_change_90d,1,"-10,319.13 to -2,466.00",136,14,10.3,0.086,0.0014,False
+behaviour,balance_change_90d,2,"-2,452.47 to 2,966.62",137,16,11.7,-0.051,0.0005,False
+behaviour,balance_change_90d,3,"2,994.20 to 10,154.27",136,17,12.5,-0.127,0.0034,False
+behaviour,balance_change_90d,4,"10,343.38 to 58,546.98",137,11,8.0,0.35,0.0215,False
+behaviour,balance_to_payment,0,-0.45 to 6.20,136,45,33.1,-1.349,0.5792,False
+behaviour,balance_to_payment,1,6.22 to 9.14,136,9,6.6,0.549,0.0486,False
+behaviour,balance_to_payment,2,9.15 to 12.64,137,8,5.8,0.676,0.0706,False
+behaviour,balance_to_payment,3,12.65 to 18.69,136,10,7.4,0.441,0.0327,False
+behaviour,balance_to_payment,4,18.72 to 203.29,137,4,2.9,1.342,0.2175,False
+behaviour,cash_withdrawal_share,-1,missing,7,6,85.7,-3.509,0.28,True
+behaviour,cash_withdrawal_share,0,0.08 to 0.65,134,5,3.7,1.117,0.1597,False
+behaviour,cash_withdrawal_share,1,0.65 to 0.79,135,3,2.2,1.591,0.2757,False
+behaviour,cash_withdrawal_share,2,0.79 to 0.96,135,6,4.4,0.95,0.1238,False
+behaviour,cash_withdrawal_share,3,0.97 to 1.00,7,0,0.0,0.666,0.004,True
+behaviour,cash_withdrawal_share,4,1.00 to 1.00,264,56,21.2,-0.737,0.2746,False
+loan terms,duration_months,0,12.00 to 12.00,131,11,8.4,0.301,0.0155,False
+loan terms,duration_months,1,24.00 to 24.00,138,17,12.3,-0.11,0.0026,False
+loan terms,duration_months,2,36.00 to 36.00,130,15,11.5,-0.039,0.0003,False
+loan terms,duration_months,3,48.00 to 48.00,138,16,11.6,-0.043,0.0004,False
+loan terms,duration_months,4,60.00 to 60.00,145,17,11.7,-0.054,0.0006,False
+borrower,had_card,1,false,646,76,11.8,-0.056,0.003,False
+borrower,had_card,2,true,36,0,0.0,2.226,0.1194,False
+district,home_avg_salary,0,"8,110.00 to 8,427.00",128,16,12.5,-0.128,0.0032,False
+district,home_avg_salary,1,"8,441.00 to 8,757.00",144,15,10.4,0.075,0.0012,False
+district,home_avg_salary,2,"8,772.00 to 9,272.00",136,16,11.8,-0.06,0.0007,False
+district,home_avg_salary,3,"9,307.00 to 10,124.00",133,14,10.5,0.061,0.0007,False
+district,home_avg_salary,4,"10,177.00 to 12,541.00",141,15,10.6,0.052,0.0005,False
+district,home_unemployment_96,0,0.43 to 1.71,132,11,8.3,0.31,0.0165,False
+district,home_unemployment_96,1,1.81 to 2.68,138,14,10.1,0.102,0.002,False
+district,home_unemployment_96,2,2.87 to 3.97,134,18,13.4,-0.208,0.0092,False
+district,home_unemployment_96,3,3.98 to 5.39,138,15,10.9,0.028,0.0002,False
+district,home_unemployment_96,4,5.44 to 9.40,140,18,12.9,-0.158,0.0054,False
+borrower,is_joint_account,1,false,537,76,14.2,-0.268,0.0624,False
+borrower,is_joint_account,2,true,145,0,0.0,3.609,0.8416,False
+loan terms,loan_amount,0,"4,980.00 to 52,788.00",136,6,4.4,0.952,0.1253,False
+loan terms,loan_amount,1,"53,076.00 to 91,248.00",136,14,10.3,0.086,0.0014,False
+loan terms,loan_amount,2,"91,584.00 to 155,616.00",137,12,8.8,0.259,0.0122,False
+loan terms,loan_amount,3,"155,640.00 to 239,160.00",136,14,10.3,0.086,0.0014,False
+loan terms,loan_amount,4,"239,460.00 to 590,820.00",137,30,21.9,-0.788,0.167,False
+behaviour,min_balance_90d,0,"-17,030.40 to 12,656.70",136,51,37.5,-1.541,0.7944,False
+behaviour,min_balance_90d,1,"12,758.10 to 19,801.60",136,6,4.4,0.952,0.1253,False
+behaviour,min_balance_90d,2,"19,827.00 to 25,120.50",137,8,5.8,0.676,0.0706,False
+behaviour,min_balance_90d,3,"25,145.60 to 33,948.10",136,6,4.4,0.952,0.1253,False
+behaviour,min_balance_90d,4,"34,104.20 to 64,270.50",137,5,3.7,1.134,0.1675,False
+behaviour,min_balance_to_payment,0,-1.89 to 2.85,136,48,35.3,-1.446,0.6833,False
+behaviour,min_balance_to_payment,1,2.89 to 4.70,136,12,8.8,0.251,0.0114,False
+behaviour,min_balance_to_payment,2,4.72 to 6.86,137,7,5.1,0.809,0.0962,False
+behaviour,min_balance_to_payment,3,6.88 to 11.26,136,5,3.7,1.126,0.1645,False
+behaviour,min_balance_to_payment,4,11.31 to 159.48,137,4,2.9,1.342,0.2175,False
+behaviour,monthly_inflow,0,"0.00 to 13,541.00",136,29,21.3,-0.755,0.1503,False
+behaviour,monthly_inflow,1,"13,609.00 to 19,914.00",136,15,11.0,0.011,0.0,False
+behaviour,monthly_inflow,2,"19,969.00 to 27,333.83",137,10,7.3,0.449,0.034,False
+behaviour,monthly_inflow,3,"27,344.33 to 42,721.33",136,8,5.9,0.668,0.0687,False
+behaviour,monthly_inflow,4,"42,732.00 to 117,152.67",137,14,10.2,0.094,0.0017,False
+behaviour,monthly_outflow,0,"0.00 to 13,776.67",136,23,16.9,-0.473,0.0534,False
+behaviour,monthly_outflow,1,"13,785.00 to 19,960.00",136,11,8.1,0.342,0.0204,False
+behaviour,monthly_outflow,2,"19,960.67 to 27,260.00",137,17,12.4,-0.118,0.0029,False
+behaviour,monthly_outflow,3,"27,333.33 to 42,281.67",136,10,7.4,0.441,0.0327,False
+behaviour,monthly_outflow,4,"42,475.00 to 125,726.67",137,15,11.0,0.019,0.0001,False
+loan terms,monthly_payment,0,"304.00 to 2,051.00",135,4,3.0,1.327,0.2107,False
+loan terms,monthly_payment,1,"2,059.00 to 3,298.00",137,16,11.7,-0.051,0.0005,False
+loan terms,monthly_payment,2,"3,312.00 to 4,537.00",137,12,8.8,0.259,0.0122,False
+loan terms,monthly_payment,3,"4,542.00 to 6,363.00",136,12,8.8,0.251,0.0114,False
+loan terms,monthly_payment,4,"6,365.00 to 9,910.00",137,32,23.4,-0.87,0.2095,False
+behaviour,n_trans_90d,0,1.00 to 15.00,123,24,19.5,-0.646,0.096,False
+behaviour,n_trans_90d,1,16.00 to 18.00,113,8,7.1,0.471,0.0306,False
+behaviour,n_trans_90d,2,19.00 to 21.00,141,18,12.8,-0.149,0.0049,False
+behaviour,n_trans_90d,3,22.00 to 25.00,147,11,7.5,0.426,0.0332,False
+behaviour,n_trans_90d,4,26.00 to 40.00,158,15,9.5,0.178,0.0068,False
+borrower,owner_age,0,13.00 to 24.00,132,18,13.6,-0.225,0.0107,False
+borrower,owner_age,1,25.00 to 32.00,133,13,9.8,0.141,0.0037,False
+borrower,owner_age,2,33.00 to 41.00,141,13,9.2,0.205,0.008,False
+borrower,owner_age,3,42.00 to 50.00,134,17,12.7,-0.144,0.0043,False
+borrower,owner_age,4,51.00 to 61.00,142,15,10.6,0.059,0.0007,False
+borrower,owner_gender,1,F,348,41,11.8,-0.062,0.002,False
+borrower,owner_gender,2,M,334,35,10.5,0.068,0.0022,False
+behaviour,payment_to_inflow,0,0.02 to 0.08,136,8,5.9,0.668,0.0687,False
+behaviour,payment_to_inflow,1,0.08 to 0.13,136,9,6.6,0.549,0.0486,False
+behaviour,payment_to_inflow,2,0.13 to 0.17,137,12,8.8,0.259,0.0122,False
+behaviour,payment_to_inflow,3,0.17 to 0.25,136,11,8.1,0.342,0.0204,False
+behaviour,payment_to_inflow,4,0.26 to 10.00,137,36,26.3,-1.025,0.3057,False
+behaviour,sd_balance_90d,0,"897.31 to 5,755.36",136,16,11.8,-0.06,0.0007,False
+behaviour,sd_balance_90d,1,"5,761.34 to 8,720.40",136,14,10.3,0.086,0.0014,False
+behaviour,sd_balance_90d,2,"8,727.66 to 13,085.86",137,12,8.8,0.259,0.0122,False
+behaviour,sd_balance_90d,3,"13,091.74 to 17,969.13",136,16,11.8,-0.06,0.0007,False
+behaviour,sd_balance_90d,4,"18,084.17 to 30,475.85",137,18,13.1,-0.182,0.0072,False
+borrower,statement_frequency,1,after transaction,32,6,18.8,-0.654,0.0263,True
+borrower,statement_frequency,2,monthly,559,59,10.6,0.071,0.004,False
+borrower,statement_frequency,3,weekly,91,11,12.1,-0.113,0.0018,False

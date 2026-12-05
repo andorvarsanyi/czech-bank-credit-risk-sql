@@ -1,0 +1,7 @@
+# raw data is downloaded by scripts/download_data.py (checksums verified)
+data/raw/*
+!data/raw/.gitkeep
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

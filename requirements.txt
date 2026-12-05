@@ -1,0 +1,4 @@
+psycopg[binary]==3.3.9
+pandas==3.0.5
+matplotlib==3.11.2
+pytest==9.1.1

@@ -1,0 +1,4 @@
+result,day_links,pct_of_links,accounts_affected,total_abs_diff_czk,median_abs_diff_czk,p95_abs_diff_czk,links_on_ambiguous_days
+1 exact match,763831,94.27,4500,0.0,0.0,0.0,636
+2 rounding (<= 0.50 CZK),46428,5.73,4432,4643.7,0.1,0.1,1955
+3 material break,9,0.0,3,139162.8,3585.1,59900.1,5

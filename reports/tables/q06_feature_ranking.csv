@@ -1,0 +1,25 @@
+feature,feature_group,feature_type,information_value,iv_strength,has_small_bin,auc,n_auc,direction
+min_balance_90d,behaviour,numeric,1.283,suspicious (> 0.5),False,0.802,682.0,lower = riskier
+min_balance_to_payment,behaviour,numeric,1.173,suspicious (> 0.5),False,0.812,682.0,lower = riskier
+any_negative_day,behaviour,flag,1.147,suspicious (> 0.5),True,0.599,682.0,higher = riskier
+cash_withdrawal_share,behaviour,numeric,1.118,suspicious (> 0.5),True,0.731,675.0,higher = riskier
+balance_to_payment,behaviour,numeric,0.949,suspicious (> 0.5),False,0.771,682.0,lower = riskier
+is_joint_account,borrower,flag,0.904,suspicious (> 0.5),False,0.62,682.0,lower = riskier
+any_penalty_interest,behaviour,flag,0.88,suspicious (> 0.5),True,0.604,682.0,higher = riskier
+avg_balance_90d,behaviour,numeric,0.706,suspicious (> 0.5),False,0.749,682.0,lower = riskier
+payment_to_inflow,behaviour,numeric,0.456,strong,False,0.694,682.0,higher = riskier
+monthly_payment,loan terms,numeric,0.444,strong,False,0.659,682.0,higher = riskier
+loan_amount,loan terms,numeric,0.307,strong,False,0.639,682.0,higher = riskier
+monthly_inflow,behaviour,numeric,0.255,medium,False,0.614,682.0,lower = riskier
+n_trans_90d,behaviour,numeric,0.172,medium,False,0.573,682.0,lower = riskier
+had_card,borrower,flag,0.122,medium,False,0.53,682.0,lower = riskier
+monthly_outflow,behaviour,numeric,0.11,medium,False,0.571,682.0,lower = riskier
+account_age_days,borrower,numeric,0.097,weak,False,0.567,682.0,lower = riskier
+balance_change_90d,behaviour,numeric,0.035,weak,False,0.54,682.0,lower = riskier
+home_unemployment_96,district,numeric,0.033,weak,False,0.542,682.0,higher = riskier
+statement_frequency,borrower,flag,0.032,weak,True,,,
+owner_age,borrower,numeric,0.027,weak,False,0.503,682.0,lower = riskier
+sd_balance_90d,behaviour,numeric,0.022,weak,False,0.503,682.0,lower = riskier
+duration_months,loan terms,numeric,0.019,not useful,False,0.523,682.0,higher = riskier
+home_avg_salary,district,numeric,0.006,not useful,False,0.523,682.0,lower = riskier
+owner_gender,borrower,flag,0.004,not useful,False,,,

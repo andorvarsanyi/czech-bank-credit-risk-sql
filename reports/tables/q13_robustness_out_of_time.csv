@@ -1,0 +1,6 @@
+sample,loans,troubled,troubled_rate_pct,auc_min_balance,auc_min_balance_to_payment,pct_referred_10k,pct_caught_10k,dev_threshold_czk,pct_referred_dev_cutoff,pct_caught_dev_cutoff
+all loans (A+C vs B+D),682,76,11.1,0.802,0.812,14.4,55.3,13500,22.3,69.7
+finished loans only (A vs B),234,31,13.2,0.75,0.746,11.5,41.9,13500,20.5,64.5
+seasoned vintages 1993-1997,524,72,13.7,0.798,0.809,13.5,52.8,13500,21.9,68.1
+development 1993-1996,328,46,14.0,0.774,0.775,12.8,50.0,13500,21.6,67.4
+out-of-time 1997,196,26,13.3,0.843,0.875,14.8,57.7,13500,22.4,69.2
