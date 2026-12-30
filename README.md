@@ -4,6 +4,8 @@
 
 Andor Varsanyi · MSc Banking and Finance · ZHAW School of Management and Law
 
+🌐 [See all my projects on my portfolio website](https://andorvarsanyi.github.io)
+
 PostgreSQL 16 · SQL (CTEs, window functions, LATERAL joins, ordered-set aggregates, GROUPING SETS, generated columns, materialized views) · data modelling · data quality · credit risk · WoE/IV · out-of-time validation · Python (export and charts only) · pytest · GitHub Actions
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791) ![SQL](https://img.shields.io/badge/SQL-13%20analysis%20queries-blue) ![Tests](https://img.shields.io/badge/tests-pytest-brightgreen) ![Data](https://img.shields.io/badge/data-PKDD'99%20Czech%20bank-orange)
@@ -219,7 +221,7 @@ The checks caught two real bugs during development:
 ## Limitations
 
 * **Label.** "Troubled" is a status at one date (end-1998), not a Basel 90-days-past-due default over a fixed 12-month horizon (CRR Art. 178). Running loans can still change status. The finished-loan test (A vs B, 234 loans, 31 bad) is the cleanest check, and it is small.
-* **Univariate.** IV, AUC and the cut-off rule look at one characteristic at a time. Correlated balance features cannot be added up. A multivariate scorecard with out-of-time validation is the natural next step; it is the subject of my Python project ([credit-pd-scorecard](https://github.com/<your-username>/credit-pd-scorecard)).
+* **Univariate.** IV, AUC and the cut-off rule look at one characteristic at a time. Correlated balance features cannot be added up. A multivariate scorecard with out-of-time validation is the natural next step; it is the subject of my Python project ([credit-pd-scorecard](https://github.com/andorvarsanyi/credit-pd-scorecard)).
 * **No costs.** The cut-off analysis shows the trade-off; choosing the point needs the bank's review cost and loss given default. "Amount" is total contractual repayments (instalment × months), not principal.
 * **Historic, anonymised data.** One Czech bank in the 1990s; amounts in CZK of that time. Results show the method, not current lending policy.
 
@@ -249,7 +251,7 @@ czech-bank-credit-risk-sql/
 ## Reproduce
 
 ```bash
-git clone https://github.com/<your-username>/czech-bank-credit-risk-sql.git
+git clone https://github.com/andorvarsanyi/czech-bank-credit-risk-sql.git
 cd czech-bank-credit-risk-sql
 docker compose up -d                       # PostgreSQL 16 on localhost:5432
 pip install -r requirements.txt
